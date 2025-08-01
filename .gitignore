@@ -1,0 +1,19 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset and models
+Dataset/
+*.h5
+
+# System-specific files
+.DS_Store
+Thumbs.db
+
+# Virtual environments (if you create one)
+env/
+venv/

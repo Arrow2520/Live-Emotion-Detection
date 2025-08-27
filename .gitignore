@@ -7,7 +7,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset and models
-Dataset/
+FER2013/
 *.h5
 
 # System-specific files
